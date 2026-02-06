@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/booking-football-cms-bulid/static/css/main.54d481d9.css",
+    "main.js": "/booking-football-cms-bulid/static/js/main.8dc35ae5.js",
+    "static/js/453.56bacfc2.chunk.js": "/booking-football-cms-bulid/static/js/453.56bacfc2.chunk.js",
+    "index.html": "/booking-football-cms-bulid/index.html",
+    "main.54d481d9.css.map": "/booking-football-cms-bulid/static/css/main.54d481d9.css.map",
+    "main.8dc35ae5.js.map": "/booking-football-cms-bulid/static/js/main.8dc35ae5.js.map",
+    "453.56bacfc2.chunk.js.map": "/booking-football-cms-bulid/static/js/453.56bacfc2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54d481d9.css",
+    "static/js/main.8dc35ae5.js"
+  ]
+}
